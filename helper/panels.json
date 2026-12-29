@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "idle_seconds": 30,
+  "fallback": "windows",
+  "claude": {
+    "timeout_seconds": 30,
+    "max_detail_chars": 140,
+    "max_question_chars": 120,
+    "max_options": 4,
+    "max_option_chars": 25
+  },
+  "decks": [
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "template": "grid",
+      "font": "cascadia",
+      "match": [
+        "windowsterminal.exe",
+        "wt.exe",
+        "cmd.exe",
+        "powershell.exe",
+        "pwsh.exe",
+        "claude.exe"
+      ],
+      "open": "wt.exe",
+      "theme": {
+        "bg": "#1F1E1D",
+        "bar": "#151413",
+        "surface": "#2D2B28",
+        "text": "#F5F4EF",
+        "muted": "#9C978C",
+        "accent": "#D97757",
+        "danger": "#B4473A",
+        "confirm": "#3F8F5B"
+      },
+      "buttons": [
+        {
+          "icon": "square",
+          "label": "Stop",
+          "hint": "Esc",
+          "style": "danger",
+          "keys": "ESC"
+        },
+        {
+          "icon": "repeat-2",
+          "label": "Mode",
+          "hint": "⇧Tab",
+          "style": "outline",
+          "keys": "SHIFT+TAB"
+        },
+        {
+          "icon": "corner-down-left",
+          "label": "Accept",
+          "hint": "Enter",
+          "style": "confirm",
+          "keys": "ENTER"
+        },
+        {
+          "icon": "history",
+          "label": "History",
+          "hint": "↑",
+          "keys": "UP"
+        },
+        {
+          "icon": "trash-2",
+          "label": "/clear",
+          "text": "/clear\n"
+        },
+        {
+          "icon": "minimize-2",
+          "label": "/compact",
+          "text": "/compact\n"
+        },
+        {
+          "icon": "cpu",
+          "label": "/model",
+          "text": "/model\n"
+        },
+        {
+          "icon": "circle-play",
+          "label": "/resume",
+          "text": "/resume\n"
+        },
+        {
+          "icon": "arrow-right-to-line",
+          "label": "Tab",
+          "hint": "Tab",
+          "keys": "TAB"
+        },
+        {
+          "icon": "undo-2",
+          "label": "Rewind",
+          "hint": "Esc Esc",
+          "keys": "ESC,ESC"
+        },
+        {
+          "icon": "clipboard-paste",
+          "label": "Paste",
+          "hint": "Ctrl+V",
+          "keys": "CTRL+V"
+        },
+        {
+          "icon": "circle-x",
+          "label": "Cancel",
+          "hint": "Ctrl+C",
+          "keys": "CTRL+C"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "template": "grid",
+      "font": "inter",
+      "match": [
+        "chatgpt.exe"
+      ],
+      "title_match": [
+        "ChatGPT"
+      ],
+      "open": "https://chatgpt.com",
+      "theme": {
+        "bg": "#212121",
+        "bar": "#171717",
+        "surface": "#2F2F2F",
+        "text": "#ECECEC",
+        "muted": "#9B9B9B",
+        "accent": "#FFFFFF",
+        "danger": "#B4473A",
+        "confirm": "#ECECEC"
+      },
+      "buttons": [
+        {
+          "icon": "square-pen",
+          "label": "New chat",
+          "hint": "Ctrl+⇧O",
+          "style": "accent",
+          "keys": "CTRL+SHIFT+O"
+        },
+        {
+          "icon": "search",
+          "label": "Search",
+          "hint": "Ctrl+K",
+          "keys": "CTRL+K"
+        },
+        {
+          "icon": "panel-left",
+          "label": "Sidebar",
+          "hint": "Ctrl+⇧S",
+          "keys": "CTRL+SHIFT+S"
+        },
+        {
+          "icon": "text-cursor-input",
+          "label": "Focus input",
+          "hint": "⇧Esc",
+          "keys": "SHIFT+ESC"
+        },
+        {
+          "icon": "send",
+          "label": "Send",
+          "hint": "Enter",
+          "keys": "ENTER"
+        },
+        {
+          "icon": "copy",
+          "label": "Copy reply",
+          "hint": "Ctrl+⇧C",
+          "keys": "CTRL+SHIFT+C"
+        },
+        {
+          "icon": "code",
+          "label": "Copy code",
+          "hint": "Ctrl+⇧;",
+          "keys": "CTRL+SHIFT+;"
+        },
+        {
+          "icon": "sliders-horizontal",
+          "label": "Instructions",
+          "hint": "Ctrl+⇧I",
+          "keys": "CTRL+SHIFT+I"
+        },
+        {
+          "icon": "trash-2",
+          "label": "Delete chat",
+          "hint": "Ctrl+⇧⌫",
+          "style": "danger",
+          "keys": "CTRL+SHIFT+BACKSPACE"
+        },
+        {
+          "icon": "keyboard",
+          "label": "Shortcuts",
+          "hint": "Ctrl+/",
+          "keys": "CTRL+/"
+        },
+        {
+          "icon": "volume-1",
+          "label": "Vol −",
+          "media": "VOL_DOWN"
+        },
+        {
+          "icon": "volume-2",
+          "label": "Vol +",
+          "media": "VOL_UP"
+        }
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "template": "media",
+      "font": "figtree",
+      "match": [
+        "spotify.exe"
+      ],
+      "open": "spotify:",
+      "theme": {
+        "bg": "#121212",
+        "bar": "#000000",
+        "surface": "#282828",
+        "text": "#FFFFFF",
+        "muted": "#B3B3B3",
+        "accent": "#1DB954",
+        "danger": "#C42B1C",
+        "confirm": "#1DB954"
+      }
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "template": "grid",
+      "font": "inter",
+      "labels": false,
+      "hints": false,
+      "match": [
+        "explorer.exe"
+      ],
+      "open": "explorer.exe",
+      "theme": {
+        "bg": "#202020",
+        "bar": "#1A1A1A",
+        "surface": "#2D2D2D",
+        "text": "#FFFFFF",
+        "muted": "#A0A0A0",
+        "accent": "#4CC2FF",
+        "danger": "#C42B1C",
+        "confirm": "#6CCB5F"
+      },
+      "buttons": [
+        {
+          "icon": "monitor",
+          "label": "Desktop",
+          "keys": "GUI+D"
+        },
+        {
+          "icon": "layers",
+          "label": "Task view",
+          "keys": "GUI+TAB"
+        },
+        {
+          "icon": "scissors",
+          "label": "Snip",
+          "style": "accent",
+          "keys": "GUI+SHIFT+S"
+        },
+        {
+          "icon": "folder-open",
+          "label": "Explorer",
+          "keys": "GUI+E"
+        },
+        {
+          "icon": "settings",
+          "label": "Settings",
+          "keys": "GUI+I"
+        },
+        {
+          "icon": "clipboard-list",
+          "label": "Clipboard",
+          "keys": "GUI+V"
+        },
+        {
+          "icon": "smile",
+          "label": "Emoji",
+          "keys": "GUI+."
+        },
+        {
+          "icon": "lock",
+          "label": "Lock",
+          "style": "danger",
+          "keys": "GUI+L"
+        },
+        {
+          "icon": "volume-1",
+          "label": "Vol down",
+          "media": "VOL_DOWN"
+        },
+        {
+          "icon": "volume-x",
+          "label": "Mute",
+          "media": "MUTE"
+        },
+        {
+          "icon": "volume-2",
+          "label": "Vol up",
+          "media": "VOL_UP"
+        },
+        {
+          "icon": "play",
+          "label": "Play pause",
+          "media": "PLAY_PAUSE"
+        }
+      ]
+    },
+    {
+      "id": "teams",
+      "name": "Teams meeting",
+      "template": "meeting",
+      "font": "inter",
+      "match": [
+        "ms-teams.exe",
+        "teams.exe"
+      ],
+      "open": "ms-teams:",
+      "theme": {
+        "bg": "#1F1F1F",
+        "bar": "#141414",
+        "surface": "#2E2E35",
+        "text": "#FFFFFF",
+        "muted": "#ADADAD",
+        "accent": "#7F85F5",
+        "danger": "#C42B1C",
+        "confirm": "#2E9E4F"
+      },
+      "buttons": [
+        {
+          "icon": "mic",
+          "label": "Microphone",
+          "sub": "Mute / unmute",
+          "hint": "Ctrl+⇧M",
+          "helper": {
+            "focus": [
+              "ms-teams.exe",
+              "teams.exe"
+            ],
+            "keys": "CTRL+SHIFT+M"
+          }
+        },
+        {
+          "icon": "video",
+          "label": "Camera",
+          "sub": "On / off",
+          "hint": "Ctrl+⇧O",
+          "helper": {
+            "focus": [
+              "ms-teams.exe",
+              "teams.exe"
+            ],
+            "keys": "CTRL+SHIFT+O"
+          }
+        },
+        {
+          "icon": "hand",
+          "label": "Raise hand",
+          "sub": "Raise / lower",
+          "hint": "Ctrl+⇧K",
+          "helper": {
+            "focus": [
+              "ms-teams.exe",
+              "teams.exe"
+            ],
+            "keys": "CTRL+SHIFT+K"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom meeting",
+      "template": "meeting",
+      "font": "inter",
+      "match": [
+        "zoom.exe"
+      ],
+      "open": "zoommtg:",
+      "theme": {
+        "bg": "#1C1C1E",
+        "bar": "#111113",
+        "surface": "#2C2C30",
+        "text": "#FFFFFF",
+        "muted": "#A8A8AD",
+        "accent": "#0B5CFF",
+        "danger": "#C42B1C",
+        "confirm": "#2E9E4F"
+      },
+      "buttons": [
+        {
+          "icon": "mic",
+          "label": "Microphone",
+          "sub": "Mute / unmute",
+          "hint": "Alt+A",
+          "helper": {
+            "focus": [
+              "zoom.exe"
+            ],
+            "keys": "ALT+A"
+          }
+        },
+        {
+          "icon": "video",
+          "label": "Camera",
+          "sub": "On / off",
+          "hint": "Alt+V",
+          "helper": {
+            "focus": [
+              "zoom.exe"
+            ],
+            "keys": "ALT+V"
+          }
+        },
+        {
+          "icon": "hand",
+          "label": "Raise hand",
+          "sub": "Raise / lower",
+          "hint": "Alt+Y",
+          "helper": {
+            "focus": [
+              "zoom.exe"
+            ],
+            "keys": "ALT+Y"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "template": "grid",
+      "font": "cascadia",
+      "match": [
+        "code.exe",
+        "cursor.exe"
+      ],
+      "open": "code",
+      "theme": {
+        "bg": "#1E1E1E",
+        "bar": "#007ACC",
+        "bartext": "#FFFFFF",
+        "surface": "#2D2D30",
+        "text": "#D4D4D4",
+        "muted": "#8C8C8C",
+        "accent": "#007ACC",
+        "danger": "#C74E39",
+        "confirm": "#3C9A5F"
+      },
+      "buttons": [
+        {
+          "icon": "play",
+          "label": "Run",
+          "hint": "F5",
+          "style": "confirm",
+          "keys": "F5"
+        },
+        {
+          "icon": "square",
+          "label": "Stop",
+          "hint": "⇧F5",
+          "style": "danger",
+          "keys": "SHIFT+F5"
+        },
+        {
+          "icon": "step-forward",
+          "label": "Step over",
+          "hint": "F10",
+          "keys": "F10"
+        },
+        {
+          "icon": "circle-dot",
+          "label": "Breakpoint",
+          "hint": "F9",
+          "keys": "F9"
+        },
+        {
+          "icon": "command",
+          "label": "Commands",
+          "hint": "Ctrl+⇧P",
+          "style": "accent",
+          "keys": "CTRL+SHIFT+P"
+        },
+        {
+          "icon": "file-search",
+          "label": "Quick open",
+          "hint": "Ctrl+P",
+          "keys": "CTRL+P"
+        },
+        {
+          "icon": "search-code",
+          "label": "Find in files",
+          "hint": "Ctrl+⇧F",
+          "keys": "CTRL+SHIFT+F"
+        },
+        {
+          "icon": "square-terminal",
+          "label": "Terminal",
+          "hint": "Ctrl+`",
+          "keys": "CTRL+`"
+        },
+        {
+          "icon": "panel-left",
+          "label": "Sidebar",
+          "hint": "Ctrl+B",
+          "keys": "CTRL+B"
+        },
+        {
+          "icon": "wand-sparkles",
+          "label": "Format",
+          "hint": "⇧Alt+F",
+          "keys": "SHIFT+ALT+F"
+        },
+        {
+          "icon": "hash",
+          "label": "Comment",
+          "hint": "Ctrl+/",
+          "keys": "CTRL+/"
+        },
+        {
+          "icon": "save-all",
+          "label": "Save all",
+          "hint": "Ctrl+K S",
+          "keys": "CTRL+K,S"
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "name": "Browser",
+      "template": "grid",
+      "font": "roboto",
+      "match": [
+        "chrome.exe",
+        "msedge.exe",
+        "firefox.exe",
+        "brave.exe"
+      ],
+      "open": "https://www.google.com",
+      "theme": {
+        "bg": "#202124",
+        "bar": "#35363A",
+        "surface": "#35363A",
+        "text": "#E8EAED",
+        "muted": "#9AA0A6",
+        "accent": "#8AB4F8",
+        "danger": "#C5221F",
+        "confirm": "#81C995"
+      },
+      "buttons": [
+        {
+          "icon": "arrow-left",
+          "label": "Back",
+          "hint": "Alt+←",
+          "keys": "ALT+LEFT"
+        },
+        {
+          "icon": "arrow-right",
+          "label": "Forward",
+          "hint": "Alt+→",
+          "keys": "ALT+RIGHT"
+        },
+        {
+          "icon": "rotate-cw",
+          "label": "Reload",
+          "hint": "Ctrl+R",
+          "keys": "CTRL+R"
+        },
+        {
+          "icon": "plus",
+          "label": "New tab",
+          "hint": "Ctrl+T",
+          "style": "accent",
+          "keys": "CTRL+T"
+        },
+        {
+          "icon": "undo-2",
+          "label": "Reopen tab",
+          "hint": "Ctrl+⇧T",
+          "keys": "CTRL+SHIFT+T"
+        },
+        {
+          "icon": "x",
+          "label": "Close tab",
+          "hint": "Ctrl+W",
+          "style": "danger",
+          "keys": "CTRL+W"
+        },
+        {
+          "icon": "chevron-left",
+          "label": "Prev tab",
+          "hint": "Ctrl+⇧Tab",
+          "keys": "CTRL+SHIFT+TAB"
+        },
+        {
+          "icon": "chevron-right",
+          "label": "Next tab",
+          "hint": "Ctrl+Tab",
+          "keys": "CTRL+TAB"
+        },
+        {
+          "icon": "link",
+          "label": "Address bar",
+          "hint": "Ctrl+L",
+          "keys": "CTRL+L"
+        },
+        {
+          "icon": "search",
+          "label": "Find",
+          "hint": "Ctrl+F",
+          "keys": "CTRL+F"
+        },
+        {
+          "icon": "download",
+          "label": "Downloads",
+          "hint": "Ctrl+J",
+          "keys": "CTRL+J"
+        },
+        {
+          "icon": "code-xml",
+          "label": "DevTools",
+          "hint": "F12",
+          "keys": "F12"
+        }
+      ]
+    }
+  ],
+  "calls": {
+    "teams": {
+      "exes": [
+        "ms-teams.exe",
+        "ms-teams_modulehost.exe",
+        "teams.exe"
+      ],
+      "title_patterns": [
+        "incoming call",
+        "is calling",
+        "calling you"
+      ],
+      "accept_video": "CTRL+SHIFT+A",
+      "accept_audio": "CTRL+SHIFT+S",
+      "decline": "CTRL+SHIFT+D",
+      "ring_seconds": 60,
+      "popup": {
+        "title": "Microsoft Teams",
+        "topmost": true,
+        "max_width": 600,
+        "max_height": 450
+      }
+    }
+  }
+}

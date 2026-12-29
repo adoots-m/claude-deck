@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# PyInstaller / Inno Setup output
+helper/build/
+helper/dist/
+installer/Output/
+# Arduino
+firmware/ClaudeDeck/build/
+*.bin
+*.elf
